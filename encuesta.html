@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de Satisfacción - Soluciones Tecnológicas Lesliesita</title>
+    <link rel="stylesheet" href="../css/estilo principal.css">
+    <style>
+        .estrellas {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 15px 0;
+        }
+        .estrella-radio {
+            display: none;
+        }
+        .estrella-label {
+            font-size: 32px;
+            color: #cbd5e0;
+            cursor: pointer;
+            transition: color 0.2s ease;
+        }
+        .estrella-radio:checked ~ .estrella-label,
+        .estrella-label:hover,
+        .estrella-label:hover ~ .estrella-label {
+            color: #ffc107;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="encabezado">
+        <img src="../imagenes/logo.jpg" alt="Logo" class="logo-encabezado">
+        <h1>Soluciones Tecnológicas Lesliesita</h1>
+        <h3>Encuesta de Satisfacción del Cliente</h3>
+    </header>
+
+    <main id="contenido">
+        <div class="formulario-container">
+            <h2 style="text-align: center; border-left: none; padding-left: 0; color: var(--primary-color);">Tu opinión es muy importante</h2>
+            <p style="text-align: center; margin-bottom: 25px;">Ayúdanos a brindarte un mejor servicio respondiendo este breve cuestionario.</p>
+            
+            <form action="#" method="post" onsubmit="alert('¡Muchísimas gracias por tu encuesta! Valoramos mucho tu opinión.'); window.location.href='pagina proyecto.html.html'; return false;">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo (Opcional):</label>
+                    <input type="text" id="nombre" class="form-control" placeholder="Ej. Ana Lilia Gómez">
+                </div>
+                <div class="form-group">
+                    <label for="servicio">Servicio Recibido:</label>
+                    <select id="servicio" class="form-control" required>
+                        <option value="">Selecciona...</option>
+                        <option value="presencial">Soporte Presencial</option>
+                        <option value="remoto">Soporte a Distancia</option>
+                        <option value="preventivo">Mantenimiento Preventivo</option>
+                        <option value="correctivo">Mantenimiento Correctivo</option>
+                        <option value="asesoria">Asesoría Técnica</option>
+                        <option value="compra">Compra de Equipo / Accesorio</option>
+                    </select>
+                </div>
+                
+                <div class="form-group" style="text-align: center;">
+                    <label style="display: block; font-weight: 600;">Califica la calidad de la atención:</label>
+                    <div class="estrellas">
+                        <!-- Rating radio inputs -->
+                        <input type="radio" name="rating" id="star5" value="5" class="estrella-radio" required><label for="star5" class="estrella-label">★</label>
+                        <input type="radio" name="rating" id="star4" value="4" class="estrella-radio"><label for="star4" class="estrella-label">★</label>
+                        <input type="radio" name="rating" id="star3" value="3" class="estrella-radio"><label for="star3" class="estrella-label">★</label>
+                        <input type="radio" name="rating" id="star2" value="2" class="estrella-radio"><label for="star2" class="estrella-label">★</label>
+                        <input type="radio" name="rating" id="star1" value="1" class="estrella-radio"><label for="star1" class="estrella-label">★</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comentarios">¿Qué podemos mejorar de nuestro servicio?</label>
+                    <textarea id="comentarios" class="form-control" rows="4" placeholder="Escribe aquí tus sugerencias o felicitaciones..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Comentarios</button>
+            </form>
+            
+            <center>
+                <a href="pagina proyecto.html.html" class="back-link">← Volver al Inicio</a>
+            </center>
+        </div>
+    </main>
+
+    <footer id="pie-pagina">
+        <p style="color: white; margin: 0;">&copy; 2026 Soluciones Tecnológicas Lesliesita. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

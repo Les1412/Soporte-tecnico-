@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estado de Reparación - Soluciones Tecnológicas Lesliesita</title>
+    <link rel="stylesheet" href="../css/estilo principal.css">
+    <style>
+        .timeline {
+            margin-top: 30px;
+            display: none;
+            flex-direction: column;
+            gap: 15px;
+            padding: 10px;
+            background: #f7fafc;
+            border-radius: 8px;
+            border: 1px solid #edf2f7;
+        }
+        .timeline-step {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 10px;
+            border-radius: 6px;
+            background: white;
+            border: 1px solid #e2e8f0;
+        }
+        .timeline-step.active {
+            border-color: #2b6cb0;
+            background: #ebf8ff;
+        }
+        .step-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: #cbd5e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        .timeline-step.active .step-icon {
+            background: #3182ce;
+        }
+        .step-info h4 {
+            margin: 0;
+            color: #2d3748;
+            font-size: 1rem;
+        }
+        .step-info p {
+            margin: 0;
+            font-size: 0.85rem;
+            color: #718096;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="encabezado">
+        <img src="../imagenes/logo.jpg" alt="Logo" class="logo-encabezado">
+        <h1>Soluciones Tecnológicas Lesliesita</h1>
+        <h3>Monitoreo de Equipos en Servicio</h3>
+    </header>
+
+    <main id="contenido">
+        <div class="formulario-container">
+            <h2 style="text-align: center; border-left: none; padding-left: 0; color: var(--primary-color);">Consulta tu Estado</h2>
+            <p style="text-align: center; margin-bottom: 25px;">Ingresa el número de orden o ticket que te entregó nuestro técnico en Coatepec Harinas.</p>
+            
+            <form onsubmit="buscarOrden(); return false;">
+                <div class="form-group">
+                    <label for="orden_input">Número de Orden (Folio):</label>
+                    <input type="text" id="orden_input" class="form-control" placeholder="Ej. ST-1090" required>
+                </div>
+                <button type="submit" class="btn-submit">Consultar Estado de Orden</button>
+            </form>
+
+            <div class="timeline" id="timelineContenedor">
+                <h3 style="text-align: center; font-size: 1.15rem; color: var(--primary-color);">Equipo: Laptop HP Pavilion 15 (Folio: <span id="lblFolio"></span>)</h3>
+                
+                <div class="timeline-step">
+                    <div class="step-icon">1</div>
+                    <div class="step-info">
+                        <h4>Recibido en Taller</h4>
+                        <p>Equipo ingresado con éxito al inventario.</p>
+                    </div>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-icon">2</div>
+                    <div class="step-info">
+                        <h4>En Diagnóstico</h4>
+                        <p>El técnico está revisando fallas de encendido.</p>
+                    </div>
+                </div>
+                <div class="timeline-step active">
+                    <div class="step-icon">3</div>
+                    <div class="step-info">
+                        <h4>En Reparación / Espera de Refacción</h4>
+                        <p>Cambiando disco de estado sólido SSD e instalando SO limpio.</p>
+                    </div>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-icon">4</div>
+                    <div class="step-info">
+                        <h4>Listo para Entrega</h4>
+                        <p>Pruebas concluidas, el equipo está listo en Coatepec Harinas.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <center>
+                <a href="pagina proyecto.html.html" class="back-link">← Volver al Inicio</a>
+            </center>
+        </div>
+    </main>
+
+    <script>
+        function buscarOrden() {
+            const folio = document.getElementById('orden_input').value;
+            document.getElementById('lblFolio').innerText = folio.toUpperCase();
+            document.getElementById('timelineContenedor').style.display = 'flex';
+        }
+    </script>
+
+    <footer id="pie-pagina">
+        <p style="color: white; margin: 0;">&copy; 2026 Soluciones Tecnológicas Lesliesita. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

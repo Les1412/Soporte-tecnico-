@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descargas - Soluciones Tecnológicas Lesliesita</title>
+    <link rel="stylesheet" href="../css/estilo principal.css">
+    <style>
+        .grid-descargas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .card-descarga {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition-speed) ease;
+        }
+        .card-descarga:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary-color);
+        }
+        .btn-descargar {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: background 0.3s ease;
+        }
+        .btn-descargar:hover {
+            background: #1976D2;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="encabezado">
+        <img src="../imagenes/logo.jpg" alt="Logo" class="logo-encabezado">
+        <h1>Soluciones Tecnológicas Lesliesita</h1>
+        <h3>Centro de Descargas y Soporte Técnico</h3>
+    </header>
+
+    <main id="contenido">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h2 style="text-align: center; border-left: none; padding-left: 0;">Herramientas Útiles para Descargar</h2>
+            <p style="text-align: center; margin-bottom: 30px;">Descarga los programas oficiales necesarios para que podamos conectarnos a tu equipo y brindarte soporte técnico a distancia.</p>
+            
+            <div class="grid-descargas">
+                <div class="card-descarga">
+                    <svg viewBox="0 0 24 24" style="width: 50px; height: 50px; fill: #d32f2f; margin: 0 auto 10px auto; display: block;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                    <h3 style="font-size: 1.15rem; margin-bottom: 5px;">AnyDesk</h3>
+                    <p style="font-size: 0.85rem; color: #718096;">Software líder para conexiones de escritorio remoto seguro.</p>
+                    <a href="https://anydesk.com/es/downloads" target="_blank" rel="noopener noreferrer" class="btn-descargar">Descargar AnyDesk</a>
+                </div>
+
+                <div class="card-descarga">
+                    <svg viewBox="0 0 24 24" style="width: 50px; height: 50px; fill: #1976D2; margin: 0 auto 10px auto; display: block;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                    <h3 style="font-size: 1.15rem; margin-bottom: 5px;">TeamViewer</h3>
+                    <p style="font-size: 0.85rem; color: #718096;">Acceso remoto para soporte interactivo y transferencia de archivos.</p>
+                    <a href="https://www.teamviewer.com/es-mx/descarga/" target="_blank" rel="noopener noreferrer" class="btn-descargar">Descargar TeamViewer</a>
+                </div>
+
+                <div class="card-descarga">
+                    <svg viewBox="0 0 24 24" style="width: 50px; height: 50px; fill: #388e3c; margin: 0 auto 10px auto; display: block;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                    <h3 style="font-size: 1.15rem; margin-bottom: 5px;">Google Chrome</h3>
+                    <p style="font-size: 0.85rem; color: #718096;">Navegador de internet más rápido, seguro y compatible.</p>
+                    <a href="https://www.google.com/intl/es-419/chrome/" target="_blank" rel="noopener noreferrer" class="btn-descargar">Descargar Chrome</a>
+                </div>
+            </div>
+            
+            <center>
+                <a href="pagina proyecto.html.html" class="back-link" style="margin-top: 40px;">← Volver al Inicio</a>
+            </center>
+        </div>
+    </main>
+
+    <footer id="pie-pagina">
+        <p style="color: white; margin: 0;">&copy; 2026 Soluciones Tecnológicas Lesliesita. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

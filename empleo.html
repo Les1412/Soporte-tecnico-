@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de Trabajo - Soluciones Tecnológicas Lesliesita</title>
+    <link rel="stylesheet" href="../css/estilo principal.css">
+</head>
+<body>
+
+    <header id="encabezado">
+        <img src="../imagenes/logo.jpg" alt="Logo" class="logo-encabezado">
+        <h1>Soluciones Tecnológicas Lesliesita</h1>
+        <h3>Únete a nuestro Equipo de Trabajo</h3>
+    </header>
+
+    <main id="contenido">
+        <div class="formulario-container">
+            <h2 style="text-align: center; border-left: none; padding-left: 0; color: var(--primary-color);">Trabaja con Nosotros</h2>
+            <p style="text-align: center; margin-bottom: 25px;">¿Eres apasionado por la tecnología, la electrónica o el soporte de software? Queremos conocer tu talento para nuestras vacantes en Coatepec Harinas.</p>
+            
+            <form action="#" method="post" onsubmit="alert('¡Postulación enviada con éxito! Revisaremos tu perfil pronto.'); window.location.href='pagina proyecto.html.html'; return false;">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" class="form-control" placeholder="Ej. Carlos Mendoza" required>
+                </div>
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" class="form-control" placeholder="carlos@correo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="especialidad">Área de Mayor Experiencia:</label>
+                    <select id="especialidad" class="form-control" required>
+                        <option value="">Selecciona una opción...</option>
+                        <option value="hardware">Reparación física y electrónica de hardware</option>
+                        <option value="software">Instalación, depuración de SO y virus</option>
+                        <option value="redes">Redes cableadas, routers y configuración Wi-Fi</option>
+                        <option value="ventas">Ventas, atención a clientes y asesoramiento</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Platícanos brevemente de tu experiencia técnica:</label>
+                    <textarea id="mensaje" class="form-control" rows="4" placeholder="Ej. Llevo 2 años dando soporte de manera independiente a PCs y laptops..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Postulación</button>
+            </form>
+            
+            <center>
+                <a href="pagina proyecto.html.html" class="back-link">← Volver al Inicio</a>
+            </center>
+        </div>
+    </main>
+
+    <footer id="pie-pagina">
+        <p style="color: white; margin: 0;">&copy; 2026 Soluciones Tecnológicas Lesliesita. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

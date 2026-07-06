@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse - Soluciones Tecnológicas Lesliesita</title>
+    <link rel="stylesheet" href="../css/estilo principal.css">
+</head>
+<body>
+
+    <header id="encabezado">
+        <img src="../imagenes/logo.jpg" alt="Logo" class="logo-encabezado">
+        <h1>Soluciones Tecnológicas Lesliesita</h1>
+        <h3>Registra tu Reporte o Cuenta de Usuario</h3>
+    </header>
+
+    <main id="contenido">
+        <div class="formulario-container">
+            <h2 style="text-align: center; border-left: none; padding-left: 0; color: var(--primary-color);">Registro de Soporte Técnico</h2>
+            <p style="text-align: center; margin-bottom: 25px;">Crea tu cuenta de cliente para reportar y consultar el estado de tu equipo en reparación.</p>
+            
+            <form action="#" method="post" onsubmit="alert('¡Registro simulado exitosamente! Nos pondremos en contacto contigo.'); return false;">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" class="form-control" placeholder="Ej. Juan Pérez" required>
+                </div>
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" class="form-control" placeholder="juan@correo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">Teléfono / WhatsApp:</label>
+                    <input type="tel" id="telefono" class="form-control" placeholder="2205787533" required>
+                </div>
+                <div class="form-group">
+                    <label for="tipo_equipo">Tipo de Equipo:</label>
+                    <select id="tipo_equipo" class="form-control" required>
+                        <option value="">Selecciona una opción...</option>
+                        <option value="laptop">Laptop / Notebook</option>
+                        <option value="escritorio">Computadora de Escritorio</option>
+                        <option value="allinone">All in One (Todo en Uno)</option>
+                        <option value="impresora">Impresora / Escáner</option>
+                        <option value="otro">Otro Componente / Periférico</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="problema">Descripción de la Falla o Problema:</label>
+                    <textarea id="problema" class="form-control" rows="4" placeholder="Ej. El equipo se calienta rápido y se apaga a los 10 minutos de uso..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Registrar Reporte</button>
+            </form>
+            
+            <center>
+                <a href="pagina proyecto.html.html" class="back-link">← Volver al Inicio</a>
+            </center>
+        </div>
+    </main>
+
+    <footer id="pie-pagina">
+        <p style="color: white; margin: 0;">&copy; 2026 Soluciones Tecnológicas Lesliesita. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Soluciones Tecnológicas Lesliesita: Expertos en soporte técnico presencial y remoto, mantenimiento de computadoras, asesorías y venta de equipos de cómputo en Coatepec Harinas, Estado de México.">
+    <title>Soluciones Tecnológicas Lesliesita</title>
+    
+    <!-- Enlace a la hoja de estilos externa -->
+    <link rel="stylesheet" href="../css/estilo principal.css">
+</head>
+
+<body>
+
+    <header id="encabezado">
+        <img src="../imagenes/logo.jpg" alt="Logo" class="logo-encabezado">
+        <h1>Soluciones Tecnológicas Lesliesita</h1>
+        <h3>Soporte Técnico, Mantenimiento, Asesoría y Venta de Equipos de Cómputo</h3>
+    </header>
+
+    <nav>
+        <ul class="menu-principal">
+            <li><a href="#inicio">Inicio</a></li>
+            <li class="dropdown">
+                <a href="#soporte">Soporte</a>
+                <ul class="submenu">
+                    <li><a href="#presencial">Presencial</a></li>
+                    <li><a href="#distancia">A Distancia</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="#mantenimiento">Mantenimiento</a>
+                <ul class="submenu">
+                    <li><a href="#preventivo">Preventivo</a></li>
+                    <li><a href="#correctivo">Correctivo</a></li>
+                    <li><a href="#predictivo">Predictivo</a></li>
+                </ul>
+            </li>
+            <li><a href="#asesoria">Asesoría</a></li>
+            <li><a href="#ventas">Ventas</a></li>
+            <li class="dropdown">
+                <a href="#contacto">Contacto</a>
+                <ul class="submenu">
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#ubicacion">Ubicación</a></li>
+                    <li><a href="#sucursales">Sucursales</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="contenido">
+
+        <!-- Sección Inicio / Bienvenido -->
+        <section class="seccion-inicio" style="margin-bottom: 40px;">
+            <h2 id="inicio" style="margin-top: 0;">Bienvenido</h2>
+            
+            <!-- Carrusel de 4 Imágenes -->
+            <div class="carrusel-container" id="carruselPrincipal">
+                <div class="carrusel-slides" id="carruselSlides">
+                    <div class="slide" id="slide-0">
+                        <img src="../imagenes/carrusel1.jpg" alt="Soporte técnico y reparación">
+                        <div class="slide-caption">
+                            <h3>Soporte Técnico Especializado</h3>
+                            <p>Servicio presencial y a distancia para computadoras, laptops y periféricos.</p>
+                        </div>
+                    </div>
+                    <div class="slide" id="slide-1">
+                        <img src="../imagenes/carrusel2.jpg" alt="Soporte remoto y redes">
+                        <div class="slide-caption">
+                            <h3>Soporte a Distancia Eficiente</h3>
+                            <p>Resolución rápida de problemas de software y configuración vía remota.</p>
+                        </div>
+                    </div>
+                    <div class="slide" id="slide-2">
+                        <img src="../imagenes/carrusel3.jpg" alt="Ventas de computadoras">
+                        <div class="slide-caption">
+                            <h3>Venta de Equipos y Accesorios</h3>
+                            <p>Encuentra laptops, periféricos y consumibles de las mejores marcas.</p>
+                        </div>
+                    </div>
+                    <div class="slide" id="slide-3">
+                        <img src="../imagenes/carrusel4.jpg" alt="Asesorías y consultoría">
+                        <div class="slide-caption">
+                            <h3>Asesoría Informática Profesional</h3>
+                            <p>Te guiamos en la toma de decisiones para optimizar tus recursos tecnológicos.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Botones de Navegación del Carrusel -->
+                <button class="carrusel-control prev" id="btnPrevCarrusel" onclick="cambiarSlide(-1)" aria-label="Diapositiva anterior">&#10094;</button>
+                <button class="carrusel-control next" id="btnNextCarrusel" onclick="cambiarSlide(1)" aria-label="Siguiente diapositiva">&#10095;</button>
+                
+                <!-- Puntos Indicadores -->
+                <div class="carrusel-indicadores" id="indicadoresCarrusel">
+                    <span class="dot active" id="dot-0" onclick="irASlide(0)" role="button" aria-label="Diapositiva 1"></span>
+                    <span class="dot" id="dot-1" onclick="irASlide(1)" role="button" aria-label="Diapositiva 2"></span>
+                    <span class="dot" id="dot-2" onclick="irASlide(2)" role="button" aria-label="Diapositiva 3"></span>
+                    <span class="dot" id="dot-3" onclick="irASlide(3)" role="button" aria-label="Diapositiva 4"></span>
+                </div>
+            </div>
+            
+            <p>
+                Somos una empresa especializada en soporte técnico, mantenimiento preventivo,
+                correctivo y predictivo, asesoría informática y venta de equipos de cómputo.
+                Nuestro objetivo es brindar soluciones tecnológicas confiables y eficientes para
+                hogares, estudiantes, negocios y empresas.
+            </p>
+        </section>
+
+        <!-- Mantenimiento de Equipos (Información General) -->
+        <section id="mantenimiento" style="margin-top: 50px;">
+            <h2>Mantenimiento de Equipos de Cómputo</h2>
+            <p>
+                En Soluciones Tecnológicas Lesliesita trabajamos para garantizar el correcto
+                funcionamiento de computadoras, laptops, impresoras y dispositivos electrónicos.
+                Nuestro personal está capacitado para resolver problemas técnicos, optimizar el
+                rendimiento de los equipos y proporcionar asesoría de alto nivel.
+            </p>
+        </section>
+
+        <!-- Soporte Presencial -->
+        <section class="seccion" id="presencial">
+            <h2>Soporte Presencial</h2>
+            <div class="grid-dos-columnas">
+                <div>
+                    <p>
+                        El soporte técnico presencial consiste en la atención directa que realiza un
+                        técnico especializado en el lugar donde se encuentra el equipo. Este servicio
+                        permite diagnosticar fallas con mayor precisión y realizar reparaciones físicas
+                        cuando es necesario.
+                    </p>
+                    
+                    <div class="info-servicio-detallado">
+                        <p><strong>¿Qué es?</strong> Es la asistencia técnica física en donde el técnico va a tu casa, local u oficina para revisar y reparar tus computadoras o laptops de forma directa.</p>
+                        <p><strong>¿Para qué sirve?</strong> Sirve para arreglar problemas físicos (hardware) que no se pueden solucionar por internet, como soldaduras, cambiar piezas rotas, limpiar ventiladores o instalar componentes nuevos.</p>
+                        <p><strong>¿Cuándo se tiene que usar?</strong> Se debe usar cuando tu computadora no prende para nada, hace ruidos feos, se le rompió la pantalla, le cayó agua o cuando quieres meterle un disco sólido SSD o más memoria RAM física.</p>
+                    </div>
+
+                    <h3>Ventajas del Soporte Presencial</h3>
+                    <ul>
+                        <li>Permite reparar problemas de hardware.</li>
+                        <li>Diagnóstico más detallado del equipo.</li>
+                        <li>Atención directa con el usuario.</li>
+                        <li>Instalación física de componentes y dispositivos.</li>
+                        <li>Mayor precisión en la solución de fallas.</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="../imagenes/soporte_presencial.jpg" alt="Técnico realizando soporte presencial" class="imagen-ilustrativa" id="imgSoportePresencial">
+                </div>
+            </div>
+        </section>
+
+        <!-- Soporte a Distancia -->
+        <section class="seccion" id="distancia">
+            <h2>Soporte a Distancia</h2>
+            <div class="grid-dos-columnas">
+                <div>
+                    <p>
+                        El soporte a distancia permite brindar asistencia técnica utilizando internet y
+                        herramientas de acceso remoto. Gracias a este servicio el técnico puede
+                        conectarse al equipo para solucionar problemas relacionados con software,
+                        configuración y seguridad informática de manera ágil y eficiente.
+                    </p>
+                    
+                    <div class="info-servicio-detallado">
+                        <p><strong>¿Qué es?</strong> Es el soporte técnico por internet en donde nos conectamos a tu computadora usando programas seguros (como AnyDesk o TeamViewer) para controlarla a la distancia.</p>
+                        <p><strong>¿Para qué sirve?</strong> Sirve para limpiar la computadora de virus, instalar programas (como Office o antivirus), configurar impresoras, y acelerar el sistema operativo de forma rápida sin tener que esperar una visita física.</p>
+                        <p><strong>¿Cuándo se tiene que usar?</strong> Se debe usar cuando tu equipo sí prende y entra a internet, pero está muy lento, le salen anuncios extraños, no abre algún programa o no puedes configurar tu impresora o correo electrónico.</p>
+                    </div>
+
+                    <h3>Ventajas del Soporte a Distancia</h3>
+                    <ul>
+                        <li>Respuesta rápida ante incidentes.</li>
+                        <li>Ahorro de tiempo y costos de traslado.</li>
+                        <li>Disponibilidad desde cualquier lugar con conexión a internet.</li>
+                        <li>Ideal para resolver problemas de software y malware.</li>
+                        <li>Atención totalmente eficiente y segura.</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="../imagenes/soporte_remoto.jpg" alt="Pantalla de soporte técnico a distancia" class="imagen-ilustrativa" id="imgSoporteDistancia">
+                </div>
+            </div>
+        </section>
+
+        <!-- Mantenimiento Preventivo -->
+        <section class="seccion" id="preventivo">
+            <h2>Mantenimiento Preventivo</h2>
+            <div class="grid-dos-columnas">
+                <div>
+                    <p>
+                        El mantenimiento preventivo consiste en realizar revisiones periódicas y tareas
+                        de limpieza física y lógica para evitar fallas futuras en los equipos de cómputo,
+                        alargando de manera considerable su vida útil.
+                    </p>
+                    
+                    <div class="info-servicio-detallado">
+                        <p><strong>¿Qué es?</strong> Es un servicio de limpieza y revisión general que se le hace a la computadora antes de que falle, para mantenerla en buen estado.</p>
+                        <p><strong>¿Para qué sirve?</strong> Sirve para quitarle todo el polvo acumulado adentro, cambiar la pasta térmica para que no se caliente, borrar archivos basura temporales y actualizar programas para evitar que empiece a fallar más adelante.</p>
+                        <p><strong>¿Cuándo se tiene que usar?</strong> Se recomienda hacerlo cada 6 meses en computadoras de casa o escuela, y cada 3 meses en oficinas o locales comerciales donde se usa diario y hay más polvo.</p>
+                    </div>
+                </div>
+                <div>
+                    <img src="../imagenes/mantenimiento.jpg" alt="Mantenimiento preventivo de componentes de cómputo" class="imagen-ilustrativa" id="imgMantenimientoPreventivo">
+                </div>
+            </div>
+        </section>
+
+        <!-- Mantenimiento Correctivo -->
+        <section class="seccion" id="correctivo">
+            <h2>Mantenimiento Correctivo</h2>
+            <p>
+                El mantenimiento correctivo se realiza cuando existe una falla crítica que afecta el
+                funcionamiento normal del equipo. Su propósito es identificar la raíz del problema (como componentes quemados,
+                pantallas rotas, fallas en disco duro o corrupción del sistema) y aplicar las acciones necesarias de reparación o reemplazo.
+            </p>
+            
+            <div class="info-servicio-detallado">
+                <p><strong>¿Qué es?</strong> Es la reparación o cambio de piezas de la computadora una vez que esta ya falló y no te deja trabajar de manera normal.</p>
+                <p><strong>¿Para qué sirve?</strong> Sirve para devolverle la vida a un equipo que ya no sirve, ya sea cambiando el disco duro descompuesto, reparando pantallas, teclados o reinstalando el sistema Windows desde cero si se corrompió.</p>
+                <p><strong>¿Cuándo se tiene que usar?</strong> Se tiene que usar de inmediato cuando el equipo se descompone, te manda pantalla azul de error, no entra a Windows, el disco duro hace ruidos raros, o se quemó por un apagón de luz.</p>
+            </div>
+        </section>
+
+        <!-- Mantenimiento Predictivo -->
+        <section class="seccion" id="predictivo">
+            <h2>Mantenimiento Predictivo</h2>
+            <p>
+                El mantenimiento predictivo se basa en el diagnóstico y monitoreo constante del estado operativo de los
+                equipos. A través de pruebas de rendimiento y sensores de salud (temperaturas, desgaste de disco, etc.),
+                podemos detectar y mitigar posibles fallas antes de que estas interrumpan las labores de su negocio.
+            </p>
+            
+            <div class="info-servicio-detallado">
+                <p><strong>¿Qué es?</strong> Es un análisis que hacemos usando programas de diagnóstico para revisar qué tan desgastadas están las piezas de tu computadora (como el disco duro o la batería) y predecir cuándo van a fallar.</p>
+                <p><strong>¿Para qué sirve?</strong> Sirve para avisarte a tiempo y guardar tu información antes de que la computadora falle por completo, permitiéndote cambiar la pieza gastada de forma planeada y sin emergencias.</p>
+                <p><strong>¿Cuándo se tiene que usar?</strong> Se usa en computadoras de empresas, servidores o equipos de trabajo muy importantes donde no te puedes permitir que la máquina falle de la nada y se pierda información valiosa.</p>
+            </div>
+        </section>
+
+        <!-- Asesoría Técnica -->
+        <section class="seccion" id="asesoria">
+            <h2>Servicio de Asesorías Técnicas</h2>
+            <p>
+                En Soluciones Tecnológicas Lesliesita ofrecemos asesorías especializadas para
+                ayudar a nuestros clientes a resolver dudas y mejorar el funcionamiento de sus
+                equipos de cómputo. Nuestro objetivo es brindar orientación profesional sobre
+                el uso, mantenimiento y optimización de computadoras, laptops, impresoras y
+                otros dispositivos tecnológicos.
+            </p>
+            
+            <div class="info-servicio-detallado">
+                <p><strong>¿Qué es?</strong> Es una charla técnica personalizada en donde te explicamos y orientamos sobre qué te conviene comprar o cómo solucionar tus dudas de computación.</p>
+                <p><strong>¿Para qué sirve?</strong> Sirve para que no gastes dinero de más comprando computadoras o piezas que no necesitas, para saber qué antivirus te conviene o para aprender a hacer respaldos seguros de tu información.</p>
+                <p><strong>¿Cuándo se tiene que usar?</strong> Debes pedirla cuando vayas a comprar una computadora nueva y no sepas cuál elegir, cuando quieras mejorar el sistema de tu oficina o negocio, o para saber cómo respaldar tus datos importantes.</p>
+            </div>
+            
+            <div class="grid-dos-columnas" style="margin-top: 30px;">
+                <div>
+                    <h3>Tipos de Asesorías</h3>
+                    <ul>
+                        <li>Asesoría para mantenimiento preventivo.</li>
+                        <li>Asesoría para solución de problemas de software.</li>
+                        <li>Asesoría para actualización de equipos.</li>
+                        <li>Asesoría para instalación y configuración de programas.</li>
+                        <li>Asesoría para seguridad informática y antivirus.</li>
+                        <li>Asesoría para respaldo y recuperación de información.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Beneficios de Nuestras Asesorías</h3>
+                    <ul>
+                        <li>Atención totalmente personalizada.</li>
+                        <li>Soluciones prácticas y muy efectivas.</li>
+                        <li>Mejor aprovechamiento de los recursos tecnológicos.</li>
+                        <li>Reducción de fallas y problemas futuros.</li>
+                        <li>Ahorro significativo de tiempo y dinero.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ventas -->
+        <section class="seccion" id="ventas">
+            <h2>Venta de Equipos y Accesorios</h2>
+            <div class="grid-dos-columnas">
+                <div>
+                    <p>
+                        Ofrecemos la venta de equipos de cómputo, accesorios y dispositivos tecnológicos
+                        para estudiantes, hogares, oficinas y negocios de Coatepec Harinas. Contamos con
+                        productos de calidad de marcas reconocidas mundialmente.
+                    </p>
+                    
+                    <div class="info-servicio-detallado">
+                        <p><strong>¿Qué es?</strong> Es nuestra área de ventas donde puedes conseguir cargadores, teclados, mouse, memorias y computadoras nuevas con garantía por escrito.</p>
+                        <p><strong>¿Para qué sirve?</strong> Sirve para que compres accesorios y refacciones originales de forma local y segura sin salir de Coatepec Harinas.</p>
+                        <p><strong>¿Cuándo se tiene que usar?</strong> Visítanos cuando se te descomponga tu cargador, cuando necesites una memoria USB para tus tareas, quieras mejorar tu computadora vieja con un disco rápido (SSD) o necesites una laptop nueva.</p>
+                    </div>
+
+                    <ul>
+                        <li>Computadoras de escritorio y laptops modernas.</li>
+                        <li>Impresoras de inyección de tinta y láser.</li>
+                        <li>Memorias USB y unidades de disco duro/SSD.</li>
+                        <li>Teclados mecánicos, ratones ergonómicos y accesorios.</li>
+                        <li>Asesoría sin costo en la compra de cualquier equipo.</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="../imagenes/ventas.jpg" alt="Accesorios y componentes de computación en venta" class="imagen-ilustrativa" id="imgVentas">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section class="seccion" id="contacto">
+            <h2>Contacto</h2>
+            <p>
+                En Soluciones Tecnológicas Lesliesita estamos comprometidos con brindar atención
+                rápida, amable y profesional a nuestros clientes. Puedes comunicarte con nosotros
+                para solicitar información sobre nuestros servicios de soporte técnico,
+                mantenimiento, asesorías o venta de equipos de cómputo.
+            </p>
+            <p>
+                Nuestro equipo está preparado para resolver dudas, programar servicios a domicilio y ofrecer
+                soluciones tecnológicas adaptadas a las necesidades de cada usuario.
+            </p>
+            <ul>
+                <li>Atención personalizada y a la medida.</li>
+                <li>Soporte presencial (domicilio) y remoto.</li>
+                <li>Asesoría tecnológica especializada.</li>
+                <li>Descuentos especiales para estudiantes.</li>
+            </ul>
+        </section>
+
+        <!-- Nosotros -->
+        <section class="seccion" id="nosotros">
+            <h2>Nosotros</h2>
+            <p>
+                Soluciones Tecnológicas Lesliesita es una empresa ubicada en Coatepec Harinas,
+                Estado de México, dedicada al soporte técnico, mantenimiento de equipos de
+                cómputo, asesoría informática y venta de productos tecnológicos.
+            </p>
+            <p>
+                Nuestra misión es proporcionar soluciones tecnológicas confiables que permitan
+                a nuestros clientes aprovechar al máximo sus recursos informáticos. Trabajamos
+                con responsabilidad, honestidad y profesionalismo para garantizar servicios de
+                alta calidad.
+            </p>
+            <p>
+                Nuestra visión es convertirnos en una empresa líder en la región, reconocida por la excelencia en
+                servicios tecnológicos y por la plena satisfacción de nuestros clientes.
+            </p>
+        </section>
+
+        <!-- Ubicación -->
+        <section class="seccion" id="ubicacion">
+            <h2>Ubicación</h2>
+            <p>
+                Nos encontramos en Coatepec Harinas, Estado de México, brindando servicios de
+                soporte técnico, mantenimiento, asesoría y venta de equipos tecnológicos para
+                toda la cabecera municipal y localidades aledañas.
+            </p>
+            <p>
+                Nuestra ubicación céntrica nos permite atender de manera óptima a estudiantes, familias, oficinas,
+                negocios y pequeñas empresas que requieren soluciones tecnológicas eficientes
+                y de confianza.
+            </p>
+        </section>
+
+        <!-- Sucursales -->
+        <section class="seccion" id="sucursales">
+            <h2>Sucursales</h2>
+            <p>
+                Actualmente nuestra matriz se encuentra en Coatepec Harinas, Estado de
+                México, desde donde coordinamos nuestros servicios de soporte en taller y a domicilio.
+            </p>
+            <p>
+                Nuestro plan de expansión a mediano plazo contempla la apertura de nuevos puntos de servicio en
+                municipios vecinos para acercar nuestras soluciones a más usuarios de la región.
+            </p>
+            <ul>
+                <li>Matriz: Cabecera Municipal de Coatepec Harinas, Estado de México.</li>
+                <li>Servicio técnico especializado y certificado.</li>
+                <li>Atención en sitio / a domicilio.</li>
+                <li>Línea directa para emergencias de software.</li>
+            </ul>
+        </section>
+
+        <!-- Precios y Tiempos de Entrega (Tablas HTML - Criterio 3) -->
+        <section class="seccion" id="precios-servicios">
+            <h2>Precios y Tiempos de Entrega</h2>
+            <p>Conoce los costos base aproximados de nuestros servicios principales y el tiempo estimado que tardamos en realizar el trabajo:</p>
+            <div style="overflow-x: auto;">
+                <table class="tabla-servicios">
+                    <thead>
+                        <tr>
+                            <th>Servicio Técnico</th>
+                            <th>Descripción del Trabajo</th>
+                            <th>Precio Estimado (MXN)</th>
+                            <th>Tiempo de Entrega</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Soporte Presencial</td>
+                            <td>Asistencia física a domicilio y cambio de refacciones locales.</td>
+                            <td>$350.00</td>
+                            <td>1 a 2 días hábiles</td>
+                        </tr>
+                        <tr>
+                            <td>Soporte a Distancia</td>
+                            <td>Desinfección de virus, instalación de software por AnyDesk.</td>
+                            <td>$250.00</td>
+                            <td>Mismo día (Inmediato)</td>
+                        </tr>
+                        <tr>
+                            <td>Mantenimiento Preventivo</td>
+                            <td>Limpieza física de polvo, cambio de pasta térmica interna.</td>
+                            <td>$350.00</td>
+                            <td>1 día hábil</td>
+                        </tr>
+                        <tr>
+                            <td>Mantenimiento Correctivo</td>
+                            <td>Cambio de pantallas, reparación de bisagras o discos duros.</td>
+                            <td>$450.00 + costo de refacción</td>
+                            <td>2 a 4 días hábiles</td>
+                        </tr>
+                        <tr>
+                            <td>Asesoría Informática</td>
+                            <td>Orientación y consultoría técnica personalizada de compras.</td>
+                            <td>$150.00</td>
+                            <td>1 hora</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Videos de Soporte Técnico (Criterio 5) -->
+        <section class="seccion" id="videos-soporte">
+            <h2>Videos Demostrativos de Soporte Técnico</h2>
+            <p>A continuación te compartimos un videotutorial muy útil para aprender a realizar mantenimiento y optimizaciones sencillas desde casa para una computadora lenta:<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Video - Lunatech</title>
+<link href="../css/estilo principal.css" rel="stylesheet" type="text/css">
+<style>
+  body {
+    margin: 0;
+    background: #0a1628;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  h1 {
+    color: #6082C8;
+    margin-bottom: 30px;
+    font-family: Arial, sans-serif;
+  }
+
+  .video-wrapper {
+    position: relative;
+    width: 90%;
+    max-width: 800px;
+    padding-bottom: 50.625%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(217, 100, 35, 0.4);
+  }
+
+  .video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>Ve nuestro video</h1>
+
+<div class="video-wrapper">
+  <iframe
+    src="https://www.youtube.com/embed/yhfMQKv8Xmk"
+    title="Video Lunatech"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</div>
+
+</body>
+</html>
+                    </div>
+                </div>
+               
+        </section>
+
+        <!-- Enlaces Rápidos (10 Enlaces - Diseño Humanizado) -->
+        <section class="seccion-enlaces" id="enlaces-rapidos">
+            <h2>Enlaces Rápidos y Servicios en Línea</h2>
+            <p>Usa los siguientes enlaces rápidos para gestionar tu servicio o acceder a herramientas de utilidad:</p>
+            <div class="lista-enlaces-humanizada">
+                <a href="registrarse.html" class="boton-enlace" id="lnk-registrarse">Registrarse (Reportar Problema)</a>
+                <a href="ingresar.html" class="boton-enlace" id="lnk-ingresar">Ingresar (Historial de Equipos)</a>
+                <a href="encuesta.html" class="boton-enlace" id="lnk-encuesta">Encuesta de Satisfacción</a>
+                <a href="cotizar.html" class="boton-enlace" id="lnk-cotizar">Cotizar Servicio en Línea</a>
+                <a href="estado_reparacion.html" class="boton-enlace" id="lnk-estado">Estado de Reparación</a>
+                <a href="faq.html" class="boton-enlace" id="lnk-faq">Preguntas Frecuentes</a>
+                <a href="garantias.html" class="boton-enlace" id="lnk-garantias">Políticas de Garantía</a>
+                <a href="descargas.html" class="boton-enlace" id="lnk-descargas">Centro de Descargas</a>
+                <a href="consejos.html" class="boton-enlace" id="lnk-consejos">Consejos Técnicos</a>
+                <a href="empleo.html" class="boton-enlace" id="lnk-empleo">Bolsa de Trabajo</a>
+            </div>
+        </section>
+
+        <!-- Redes Sociales (Diseño Humanizado) -->
+        <section class="seccion-redes" id="redes-sociales">
+            <h2>Nuestras Redes Sociales</h2>
+            <div class="redes-container-humanizada">
+                <a href="https://www.facebook.com/share/1HUupDsuTz/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="link-red facebook" id="btn-fb">📘 Facebook</a>
+                <a href="https://www.instagram.com/tecnocompu1431?igsh=dmc0YzF0ZWl1eGhz&utm_source=qr" target="_blank" rel="noopener noreferrer" class="link-red instagram" id="btn-ig">📸 Instagram</a>
+                <a href="https://www.youtube.com/@tecnocompulescit" target="_blank" rel="noopener noreferrer" class="link-red youtube" id="btn-yt">🎥 YouTube</a>
+                <a href="https://wa.me/522205787533" target="_blank" rel="noopener noreferrer" class="link-red whatsapp" id="btn-wa">💬 WhatsApp</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="pie-pagina">
+        <p style="color: white; margin: 0;">&copy; 2026 Soluciones Tecnológicas Lesliesita. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Script de control dinámico para el Carrusel -->
+    <script>
+        let slideIndex = 0;
+        let autoPlayTimer;
+
+        function mostrarSlide(index) {
+            const slidesContainer = document.getElementById('carruselSlides');
+            const dots = document.querySelectorAll('.dot');
+            const totalSlides = 4;
+
+            if (index >= totalSlides) {
+                slideIndex = 0;
+            } else if (index < 0) {
+                slideIndex = totalSlides - 1;
+            } else {
+                slideIndex = index;
+            }
+
+            // Desplazar el contenedor
+            slidesContainer.style.transform = `translateX(-${slideIndex * 25}%)`;
+
+            // Actualizar la clase activa en los puntos
+            dots.forEach((dot, idx) => {
+                if (idx === slideIndex) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            });
+        }
+
+        // Funciones manuales
+        function cambiarSlide(direccion) {
+            resetAutoPlay();
+            mostrarSlide(slideIndex + direccion);
+        }
+
+        function irASlide(index) {
+            resetAutoPlay();
+            mostrarSlide(index);
+        }
+
+        function startAutoPlay() {
+            autoPlayTimer = setInterval(() => {
+                mostrarSlide(slideIndex + 1);
+            }, 6000); // Cambio de imagen cada 6 segundos
+        }
+
+        function resetAutoPlay() {
+            clearInterval(autoPlayTimer);
+            startAutoPlay();
+        }
+
+        // Inicializar carrusel al cargar la página
+        document.addEventListener('DOMContentLoaded', () => {
+            mostrarSlide(0);
+            startAutoPlay();
+        });
+    </script>
+
+</body>
+</html>

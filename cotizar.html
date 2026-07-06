@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizar en Línea - Soluciones Tecnológicas Lesliesita</title>
+    <link rel="stylesheet" href="../css/estilo principal.css">
+    <style>
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            gap: 10px;
+        }
+        .checkbox-group input {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        .checkbox-group label {
+            margin-bottom: 0;
+            font-weight: normal;
+            font-size: 1.05rem;
+            cursor: pointer;
+        }
+        .resultado-cotizacion {
+            background: #e6fffa;
+            border: 1px solid #319795;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 20px;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #234e52;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="encabezado">
+        <img src="../imagenes/logo.jpg" alt="Logo" class="logo-encabezado">
+        <h1>Soluciones Tecnológicas Lesliesita</h1>
+        <h3>Cotizador de Servicios en Línea</h3>
+    </header>
+
+    <main id="contenido">
+        <div class="formulario-container">
+            <h2 style="text-align: center; border-left: none; padding-left: 0; color: var(--primary-color);">Simulador de Presupuestos</h2>
+            <p style="text-align: center; margin-bottom: 25px;">Selecciona los servicios que requiere tu computadora para calcular un estimado aproximado.</p>
+            
+            <form id="cotizadorForm" onsubmit="calcularCotizacion(); return false;">
+                <div class="form-group">
+                    <label>Mantenimientos y Limpieza:</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="srv_limpieza" value="350">
+                        <label for="srv_limpieza">Limpieza física interna profunda + pasta térmica ($350 MXN)</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="srv_optimizar" value="250">
+                        <label for="srv_optimizar">Optimización lógica de sistema y antivirus ($250 MXN)</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="srv_formateo" value="450">
+                        <label for="srv_formateo">Formateo e instalación de Windows + Office ($450 MXN)</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Instalaciones y Refacciones (Mano de obra):</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="srv_ram" value="150">
+                        <label for="srv_ram">Instalación y testeo de Memoria RAM ($150 MXN)</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="srv_ssd" value="200">
+                        <label for="srv_ssd">Instalación de Unidad de Estado Sólido SSD ($200 MXN)</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="srv_pantalla" value="350">
+                        <label for="srv_pantalla">Cambio y montaje de Pantalla de Laptop ($350 MXN)</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">Calcular Presupuesto Aproximado</button>
+            </form>
+
+            <div class="resultado-cotizacion" id="cajaResultado">
+                Total Estimado: $<span id="montoTotal">0</span> MXN
+                <p style="font-size: 0.85rem; font-weight: normal; margin-top: 5px; color: #4a5568;">Nota: Los precios de las refacciones físicas no están incluidos en este simulador y varían según la marca y modelo de tu equipo.</p>
+            </div>
+            
+            <center>
+                <a href="pagina proyecto.html.html" class="back-link">← Volver al Inicio</a>
+            </center>
+        </div>
+    </main>
+
+    <script>
+        function calcularCotizacion() {
+            let total = 0;
+            const checkboxes = document.querySelectorAll('#cotizadorForm input[type="checkbox"]');
+            checkboxes.forEach(cb => {
+                if (cb.checked) {
+                    total += parseInt(cb.value);
+                }
+            });
+            document.getElementById('montoTotal').innerText = total;
+            document.getElementById('cajaResultado').style.display = 'block';
+        }
+    </script>
+
+    <footer id="pie-pagina">
+        <p style="color: white; margin: 0;">&copy; 2026 Soluciones Tecnológicas Lesliesita. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
